@@ -1,0 +1,6 @@
+{
+  "name": "GeeVolt",
+  "description": "Green solutions and recycling for a sustainable, eco-friendly future.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
